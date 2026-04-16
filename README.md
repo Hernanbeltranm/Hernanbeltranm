@@ -1,16 +1,65 @@
-## Hi there 👋
+<h1 align="center">¡Hola! Soy Hernan Beltran 👋</h1>
 
-<!--
-**Hernanbeltranm/Hernanbeltranm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Estudiante de Desarrollo de Software en la UNAD • Trainee en Globant • Colombia
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://herbeltranm.dev" target="_blank">
+    <img src="https://img.shields.io/badge/Portafolio-herbeltranm.dev-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portafolio" />
+  </a>
+  <a href="https://github.com/Hernanbeltranm" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Hernanbeltranm-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Sobre mí
+
+Soy un estudiante de desarrollo de software apasionado por crear soluciones útiles y seguir creciendo en el mundo de la tecnología. Actualmente me desempeño como trainee en Globant y continúo fortaleciendo mis habilidades técnicas y profesionales.
+
+- 🎓 Estudiante de Desarrollo de Software en la UNAD
+- 💼 Trainee en Globant
+- 🌱 Aprendiendo y mejorando en desarrollo backend y web
+- 🧠 Con bases en Java y Python
+- 🌐 Conocimientos en HTML, CSS y SQL
+
+---
+
+## 🛠️ Tecnologías y herramientas
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,python,html,css,mysql,git,github,vscode" />
+</p>
+
+---
+
+## 📌 Enfoque actual
+
+- Desarrollo de proyectos con buenas prácticas
+- Fortalecimiento de lógica de programación
+- Construcción de experiencias web claras y funcionales
+- Aprendizaje continuo en entornos colaborativos
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=Hernanbeltranm&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hernanbeltranm&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 📫 Contacto
+
+- 🌍 Sitio web: <a href="https://herbeltranm.dev">herbeltranm.dev</a>
+- 📍 Ubicación: Colombia
+
+---
+
+<p align="center">
+  Gracias por visitar mi perfil ⭐
+</p>
