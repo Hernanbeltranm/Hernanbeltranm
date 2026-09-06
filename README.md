@@ -47,8 +47,8 @@ Soy un estudiante de desarrollo de software apasionado por crear soluciones úti
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=Hernanbeltranm&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hernanbeltranm&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Hernanbeltranm&theme=tokyonight" alt="Estadísticas de GitHub" />
+  <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hernanbeltranm&theme=tokyonight" alt="Lenguajes más usados" />
 </p>
 
 ---
